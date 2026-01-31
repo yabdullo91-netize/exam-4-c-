@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\bin\Debug\net10.0\Infrestructure.deps.json
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\bin\Debug\net10.0\Infrestructure.dll
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\bin\Debug\net10.0\Infrestructure.pdb
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\bin\Debug\net10.0\Domain.dll
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\bin\Debug\net10.0\Domain.pdb
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\obj\Debug\net10.0\Infrestructure.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\obj\Debug\net10.0\Infrestructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\obj\Debug\net10.0\Infrestructure.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\obj\Debug\net10.0\Infrestructure.AssemblyInfo.cs
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\obj\Debug\net10.0\Infrestructure.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\obj\Debug\net10.0\Infrestr.15B85F12.Up2Date
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\obj\Debug\net10.0\Infrestructure.dll
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\obj\Debug\net10.0\refint\Infrestructure.dll
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\obj\Debug\net10.0\Infrestructure.pdb
+C:\Users\user\Desktop\C#\exam 4\Infrestructure\obj\Debug\net10.0\ref\Infrestructure.dll

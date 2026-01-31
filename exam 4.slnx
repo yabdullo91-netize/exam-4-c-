@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/MainApp/">
+    <Project Path="MainApp/mainApp.csproj" />
+  </Folder>
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Infrestructure/Infrestructure.csproj" />
+</Solution>
